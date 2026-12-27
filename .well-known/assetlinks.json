@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.devoryxstudio.twa",
+      "sha256_cert_fingerprints": ["0F:99:79:A9:5A:3D:2C:C8:BE:56:D3:4D:10:6A:8E:CD:68:03:B1:75:9C:5F:EB:99:E5:F9:7F:95:C6:77:A3:3D"]
+    }
+  }
+]
